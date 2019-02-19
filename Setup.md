@@ -1,7 +1,8 @@
 ### Edit site defaults
 
-```
-$EDITOR .site_config # set blog name, URL, description, etc
+```bash
+# set blog name, URL, description, etc
+$EDITOR .site_config 
 ```
 
 That's it.
