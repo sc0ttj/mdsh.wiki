@@ -18,4 +18,4 @@
 
 - to disable Google Fonts, set `$blog_fonts=""` in the `.site_config` config file
 - your pages will load quicker, but you lose control over how your fonts look
-- most systems have decent looking system fonts with good Unicode support these days
+- (most systems have OK looking fonts with good Unicode support nowadays)
