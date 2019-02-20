@@ -1,4 +1,10 @@
-### Performance
+### Writing blog posts
+
+To create a blog post, use `create_post`.
+
+To create any other kind of page, use `./create_page`.
+
+### Improving site performance
 
 1. Deploy your site to a web server that supports HTTP2:
 
