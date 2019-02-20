@@ -2,7 +2,7 @@
 
 To create a blog post, use `create_post`.
 
-To create any other kind of page, use `./create_page`.
+To create any other kind of page, use `create_page`.
 
 ### Improving site performance
 
