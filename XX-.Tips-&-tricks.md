@@ -16,5 +16,5 @@
 
 4. Use system fonts only:
 
-- set `$blog_fonts=""` to disable Google Fonts
+- to disable Google Fonts, set `$blog_fonts=""` in the `.site_config` config file
 - your pages will load quicker, but you lose control over how your fonts look
