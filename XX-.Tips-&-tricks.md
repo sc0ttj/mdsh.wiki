@@ -7,7 +7,7 @@
 2. When adding JS dependencies to a page or post:
 
 - *don't add jQuery* - use a smaller, faster alternative. 
-- you can use `cash-dom` (recommended), `cheerio` or `sprint-js`, or `chibi-js` instead.
+- use `cash-dom` (recommended), `cheerio`, `sprint-js`, or `chibi-js` instead.
 
 3. Don't use too many JS deps:
 
