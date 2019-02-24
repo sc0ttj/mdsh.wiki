@@ -1,5 +1,3 @@
-## Contents:
-
 * [Requirements](https://github.com/sc0ttj/mdsh/wiki/01.-Requirements)
 * [Install](https://github.com/sc0ttj/mdsh/wiki/02.-Install)
 * [Setup](https://github.com/sc0ttj/mdsh/wiki/03.-Setup)
