@@ -29,5 +29,6 @@ To create any other kind of page, use `create_page`.
 ### Running a local web server
 
 - The `server` script included with `mdsh` requires the `httpd` command
-- You can use a different web server, instead of using `server`, if you prefer.
+- Use `server start` or `server stop` to control you web server
+- You can use a different web server, instead of using `server`, if you prefer
 - Any web server you use must be run from the right directory (see [Setup](https://github.com/sc0ttj/mdsh/wiki/03.-Setup#blog_url))
