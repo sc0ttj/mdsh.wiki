@@ -25,3 +25,8 @@ To create any other kind of page, use `create_page`.
 - to disable Google Fonts, set `$blog_fonts=""` in the `.site_config` config file
 - your pages will load quicker, but you lose control over how your fonts look
 - (most systems have OK looking fonts with good Unicode support nowadays)
+
+### Running a local web server
+
+- The `server` script included with `mdsh` requires `httpd` to be installed (busybox or apache)
+- To use a different web server, just run it from the right directory, instead of using `server`
