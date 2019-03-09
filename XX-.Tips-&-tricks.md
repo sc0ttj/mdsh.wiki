@@ -1,8 +1,8 @@
 ### Writing blog posts
 
-To create a blog post, use `create_post`.
+To create a blog post, use `new post`.
 
-To create any other kind of page, use `create_page`.
+To create any other kind of page, use `new page`.
 
 ### Improving site performance
 
@@ -20,7 +20,7 @@ To create any other kind of page, use `create_page`.
 - only use what you need - the JS dependencies are *optional*.
 - your blog will still work with no JavaScript dependencies.
 
-4. Use system fonts only:
+4. Use system fonts only (don't use Web Fonts):
 
 - to disable Google Fonts, set `$blog_fonts=""` in the `.site_config` config file
 - your pages will load quicker, but you lose control over how your fonts look
